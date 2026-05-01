@@ -14,7 +14,7 @@ export default function App() {
       <BrowserRouter>
         <div className="app-shell">
           <header>
-            <h1>React Router + Auth Demo</h1>
+            <h1>React Router </h1>
             <nav>
               <Link to="/">Home</Link>
               <Link to="/public">Public</Link>
